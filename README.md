@@ -10,7 +10,7 @@ TikTok Pixel is a piece of javascript code that you can place on your website th
 
 ## About TikTok Pixel x GTM Integration
 
-You can use Google Tag Manger (GTM) to manage TikTok Pixel code installation and use this template to help configure pixel events to trigger on your website events. [Learn more](https://business-api.tiktok.com/portal/docs?id=1799004006287425)  
+You can use Google Tag Manager (GTM) to manage TikTok Pixel code installation and use this template to help configure pixel events to trigger on your website events. [Learn more](https://business-api.tiktok.com/portal/docs?id=1799004006287425)  
   * You need to first install the TikTok Base Code before using this template. See [Base Code and Template Installation](#base-code-and-template-installation).
   * This template parses Google Analytics 4 (GA4) events received by GTM web container, converts them to TikTok events and fires the Pixel events. The template also allows you to manually configure events and parameters to send to TikTok.
     * If you use TikTok Event Builder (Recommended) to configure Pixel events firing, then you don't need to use this template. Learn more about [Event Builder](https://ads.tiktok.com/help/article/about-event-builder-2).
@@ -44,11 +44,11 @@ We recommend setting up Pixel x GTM Integration using TikTok Events Manager's in
 
 ### (Recommended) Using TikTok Event Builder
 For TikTok Pixel x GTM Integration, we recommend setting up events using TikTok Event Builder. Learn more about [Event Builder](https://ads.tiktok.com/help/article/about-event-builder-2).
-* You don't need to install this template if you uses Event Builder.
+* You don't need to install this template if you use Event Builder.
 
 ### Using GTM data layer or manually configure events
 Use this template if you plan to use GTM data layer or want to manually configure events
-  * The template recognizes [Google Analytics 4 (GA4) standard events and schema](https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm), and will convert those to TikTok events and fires the Pixel events.  Follow the developer document on [Set up TikTok events with GTM data layer](https://business-api.tiktok.com/portal/docs?id=1799004097478658) to complete the setup.
+  * The template recognizes [Google Analytics 4 (GA4) standard events and schema](https://developers.google.com/analytics/devguides/collection/ga4/reference/events?client_type=gtm), and will convert those to TikTok events and fire the Pixel events.  Follow the developer document on [Set up TikTok events with GTM data layer](https://business-api.tiktok.com/portal/docs?id=1799004097478658) to complete the setup.
   * You can also use the <i>Parameter Override</i> section in this template to manually set up TikTok events/parameters or override specific events/parameters parsed from GA4 events. See the developer document on [Set up TikTok events manually](https://business-api.tiktok.com/portal/docs?id=1799004110681154).
 <br><br>
 
